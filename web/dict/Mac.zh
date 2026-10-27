@@ -1,3 +1,15 @@
+"Always show worktree list">*.*<"始终显示工作树列表">*.*<未分类>*.*<renderer.js
+"Diff Tab Size">*.*<"差异标签大小">*.*<未分类>*.*<renderer.js
+"Miscellaneous">*.*<"杂项">*.*<未分类>*.*<renderer.js
+"Open in GitHub Copilot">*.*<"在GitHub Copilot中打开">*.*<未分类>*.*<main.js
+" already exists">*.*<" 的标签已经存在">*.*<未分类>*.*<renderer.js
+"A tag named ">*.*<"名为 ">*.*<未分类>*.*<renderer.js
+`Primary Remote Repository (${e.name}) URL`>*.*<`主远程仓库 (${e.name}) URL`>*.*<未分类>*.*<renderer.js
+"Git Config">*.*<"Git 配置">*.*<未分类>*.*<renderer.js
+return"Use my global Git config">*.*<return"使用我的全局 Git 配置">*.*<未分类>*.*<renderer.js
+return"Use a local Git config">*.*<return"使用本地 Git 配置">*.*<未分类>*.*<renderer.js
+"You can update your ",n," git configuration ",s," in your ",i,".">*.*<"您可以在 ",i," 中更新您的 ",n," Git 配置 ",s,"。">*.*<未分类>*.*<renderer.js
+"Open Git Settings">*.*<"打开 Git 设置">*.*<未分类>*.*<renderer.js
 "Cancel generating commit details">*.*<"取消生成提交详情">*.*<未分类>*.*<renderer.js
 ?"Generating commit details…">*.*<?"正在生成提交详情…">*.*<未分类>*.*<renderer.js
 "Review and edit the generated message carefully before use.">*.*<"使用前请仔细检查并编辑生成的提交信息。">*.*<未分类>*.*<renderer.js
@@ -418,7 +430,7 @@ Show in Explorer>*.*<在资源管理器中显示>*.*<待分组>*.*<renderer.js
 "Copy File Path">*.*<"复制文件路径">*.*<待分组>*.*<renderer.js
 "Copy Relative File Path">*.*<"复制文件相对路径">*.*<待分组>*.*<renderer.js
 "Open in External Editor">*.*<"在外部编辑器中打开">*.*<待分组>*.*<renderer.js
-Open with Default Program>*.*<使用默认程序打开>*.*<待分组>*.*<renderer.js
+"Open with Default Program">*.*<"使用默认程序打开">*.*<待分组>*.*<renderer.js
 "Recycle Bin",>*.*<"回收站",>*.*<待分组>*.*<renderer.js
 View your stashed changes>*.*<查看暂存更改>*.*<待分组>*.*<renderer.js
 "You have ">*.*<"你有 ">*.*<待分组>*.*<renderer.js
