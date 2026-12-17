@@ -1,3 +1,6 @@
+`${e} conflicted files`>*.*<`${e} 个冲突文件`>*.*<未分类>*.*<renderer.js
+`Resolve conflicts before ${l.kind}`>*.*<`在 ${l.kind} 之前解决冲突`>*.*<冲突弹窗>*.*<renderer.js
+`Resolve conflicts before ${e}`>*.*<`在 ${e} 之前解决冲突`>*.*<冲突弹窗>*.*<renderer.js
 "Always show worktree list">*.*<"始终显示工作树列表">*.*<未分类>*.*<renderer.js
 "Diff Tab Size">*.*<"差异标签大小">*.*<未分类>*.*<renderer.js
 "Miscellaneous">*.*<"杂项">*.*<未分类>*.*<renderer.js
@@ -1636,3 +1639,501 @@ Sorry, I can't find any changed files matching the following filters: ${n}>*.*<�
 "No">*.*<"否">*.*<补全-zh-CN>*.*<renderer.js
 "Ok">*.*<"确定">*.*<补全-zh-CN>*.*<renderer.js
 "W:">*.*<"W：">*.*<补全-zh-CN>*.*<renderer.js
+"Failed opening contact support page">*.*<"无法打开联系支持页面">*.*<补全-zh-CN>*.*<main.js
+"Failed opening issue creation page">*.*<"无法打开问题创建页面">*.*<补全-zh-CN>*.*<main.js
+"Failed opening keyboard shortcuts page">*.*<"无法打开键盘快捷键页面">*.*<补全-zh-CN>*.*<main.js
+"Failed opening user guides page">*.*<"无法打开用户指南页面">*.*<补全-zh-CN>*.*<main.js
+`Failed to load metadata for path '${e}'`>*.*<`无法加载路径 '${e}' 的元数据`>*.*<补全-zh-CN>*.*<main.js
+`Preventing direct open of path '${e}' because it was identified as an application bundle`>*.*<`阻止直接打开路径 '${e}'，因为它被识别为应用程序包`>*.*<补全-zh-CN>*.*<main.js
+`Trying to get the folder contents of a non-folder at '${e}'`>*.*<`尝试读取非文件夹 '${e}' 的内容`>*.*<补全-zh-CN>*.*<main.js
+`Unable to confirm revealing folder '${e}'`>*.*<`无法确认显示文件夹 '${e}'`>*.*<补全-zh-CN>*.*<main.js
+`Unable to retrieve file information for ${e}`>*.*<`无法获取 ${e} 的文件信息`>*.*<补全-zh-CN>*.*<main.js
+`Unable to reveal folder '${e}'`>*.*<`无法显示文件夹 '${e}'`>*.*<补全-zh-CN>*.*<main.js
+`Update from ${i}`>*.*<`更新来自 ${i}`>*.*<补全-zh-CN>*.*<main.js
+'If you configure the Software to work with one or more accounts on the GitHub.com website or with an instance of GitHub Enterprise Server, your use of the Software will also be governed your applicable GitHub.com website Terms of Service and/or the license agreement applicable to your instance of GitHub Enterprise ("GitHub Terms").'>*.*<'如果您将本软件配置为使用 GitHub.com 网站上的一个或多个账户，或某个 GitHub Enterprise Server 实例，则您对本软件的使用还将受适用的 GitHub.com 网站服务条款和/或适用于您的 GitHub Enterprise 实例的许可协议（“GitHub 条款”）约束。'>*.*<补全-zh-CN>*.*<renderer.js
+'The license grant included with the Software is not for GitHub\'s trademarks, which include the Software logo designs. GitHub reserves all trademark and copyright rights in and to all GitHub trademarks. GitHub\'s logos include, for instance, the stylized designs that include "logo" in the file title in the "logos" folder.'>*.*<'本软件所含的许可授予并不涵盖 GitHub 的商标，其中包括本软件的标志设计。GitHub 保留对所有 GitHub 商标的商标权与版权。GitHub 的标志包括例如在“logos”文件夹中、文件名含有“logo”的风格化设计。'>*.*<补全-zh-CN>*.*<renderer.js
+'The open source license for the Software is included in the "Open Source Notices" documentation that is included with the Software. That documentation also includes copies of all applicable open source licenses.'>*.*<'本软件的开源许可证包含在随软件提供的“开源声明”文档中。该文档还包含所有适用开源许可证的副本。'>*.*<补全-zh-CN>*.*<renderer.js
+'The Software may include an auto-update service ("Service"). If you choose to use the Service or you download Software that automatically enables the Service, GitHub will automatically update the Software when a new version is available.'>*.*<'本软件可能包含自动更新服务（“服务”）。如果您选择使用该服务，或您下载的软件自动启用了该服务，则当有新版本可用时，GitHub 将自动更新本软件。'>*.*<补全-zh-CN>*.*<renderer.js
+'Third-Party Packages. The Software supports third-party "Packages" which may modify, add, remove, or alter the functionality of the Software. These Packages are not covered by these Application Terms and may include their own license which governs your use of that particular package.'>*.*<'第三方包。本软件支持第三方“包”，这些包可能修改、添加、移除或改变本软件的功能。这些包不受本应用条款约束，并可能自带约束您使用该包的许可证。'>*.*<补全-zh-CN>*.*<renderer.js
+" Create">*.*<" 创建">*.*<补全-zh-CN>*.*<renderer.js
+" Enterprise">*.*<" 企业版">*.*<补全-zh-CN>*.*<renderer.js
+" This change can be committed to the parent repository.">*.*<" 此更改可以提交到父仓库。">*.*<补全-zh-CN>*.*<renderer.js
+" to continue?">*.*<" 才能继续？">*.*<补全-zh-CN>*.*<renderer.js
+" You can bypass these rules.">*.*<" 您可以绕过这些规则。">*.*<补全-zh-CN>*.*<renderer.js
+"_No description provided._">*.*<"_未提供描述。_">*.*<补全-zh-CN>*.*<renderer.js
+", but feel free to use any.">*.*<"，也可以随便使用其他的。">*.*<补全-zh-CN>*.*<renderer.js
+"'s default branch.">*.*<"的默认分支。">*.*<补全-zh-CN>*.*<renderer.js
+"(GitHub Enterprise)">*.*<"（GitHub Enterprise）">*.*<补全-zh-CN>*.*<renderer.js
+"(GitHub.com)">*.*<"（GitHub.com）">*.*<补全-zh-CN>*.*<renderer.js
+"(resets monthly)">*.*<"（每月重置）">*.*<补全-zh-CN>*.*<renderer.js
+"A commit allows you to save sets of changes. In the “summary“ field in the bottom left, write a short message that describes the changes you made. When you’re done, click the blue Commit button to finish.">*.*<"提交用于保存一组更改。在左下角的“摘要”栏写一句简短说明，描述您所做的更改。完成后，点击蓝色的提交按钮。">*.*<补全-zh-CN>*.*<renderer.js
+"Add Account">*.*<"添加账户">*.*<补全-zh-CN>*.*<renderer.js
+"AI credits preset">*.*<"AI 额度预设">*.*<补全-zh-CN>*.*<renderer.js
+"Alias">*.*<"别名">*.*<补全-zh-CN>*.*<renderer.js
+"Already installed it? Let us know where in">*.*<"已经安装了？请告诉我们它的位置：">*.*<补全-zh-CN>*.*<renderer.js
+"Always available in the toolbar or">*.*<"始终可在工具栏中使用，或">*.*<补全-zh-CN>*.*<renderer.js
+"Always Use Copilot for Conflict Resolution?">*.*<"始终使用 Copilot 解决冲突？">*.*<补全-zh-CN>*.*<renderer.js
+"App location">*.*<"应用位置">*.*<补全-zh-CN>*.*<renderer.js
+"appears to be a Git repository. Would you like to">*.*<"看起来是一个 Git 仓库。是否要">*.*<补全-zh-CN>*.*<renderer.js
+"appears to be a subfolder of Git repository.">*.*<"看起来是某个 Git 仓库的子文件夹。">*.*<补全-zh-CN>*.*<renderer.js
+"appears to be owned by another user on your machine. Adding untrusted repositories may automatically execute files in the repository.">*.*<"似乎归这台电脑上的其他用户所有。添加不受信任的仓库可能会自动执行仓库中的文件。">*.*<补全-zh-CN>*.*<renderer.js
+"Apple silicon">*.*<"Apple 芯片">*.*<补全-zh-CN>*.*<renderer.js
+"Apply expiry">*.*<"应用过期时间">*.*<补全-zh-CN>*.*<renderer.js
+"Assign selected">*.*<"分配所选">*.*<补全-zh-CN>*.*<renderer.js
+"Assisted Commits">*.*<"辅助提交">*.*<补全-zh-CN>*.*<renderer.js
+"Avatar for unknown user">*.*<"未知用户的头像">*.*<补全-zh-CN>*.*<renderer.js
+"Avatar token missing">*.*<"缺少头像令牌">*.*<补全-zh-CN>*.*<renderer.js
+"Avatar tokens are only available for ghe.com">*.*<"头像令牌仅适用于 ghe.com">*.*<补全-zh-CN>*.*<renderer.js
+"Avatar URL already resolved or endpoint is missing">*.*<"头像 URL 已解析，或缺少端点">*.*<补全-zh-CN>*.*<renderer.js
+"Avatar URL">*.*<"头像 URL">*.*<补全-zh-CN>*.*<renderer.js
+"Cached input">*.*<"缓存输入">*.*<补全-zh-CN>*.*<renderer.js
+"Can't check for updates on macOS 12 or older. Next available update only supports macOS 13 and later">*.*<"无法在 macOS 12 或更早版本上检查更新。下一个可用更新仅支持 macOS 13 及更高版本">*.*<补全-zh-CN>*.*<renderer.js
+"Can't check for updates on Windows 8.1 or older. Next available update only supports Windows 10 and later">*.*<"无法在 Windows 8.1 或更早版本上检查更新。下一个可用更新仅支持 Windows 10 及更高版本">*.*<补全-zh-CN>*.*<renderer.js
+"Can't find \"">*.*<"找不到“">*.*<补全-zh-CN>*.*<renderer.js
+"Cannot publish detached HEAD">*.*<"无法发布游离 HEAD">*.*<补全-zh-CN>*.*<renderer.js
+"Cannot resolve while operation is being aborted">*.*<"操作正在中止，无法解决冲突">*.*<补全-zh-CN>*.*<renderer.js
+"Change resolution choice">*.*<"更改解决方式">*.*<补全-zh-CN>*.*<renderer.js
+"Checking for ability to rebase automatically…">*.*<"正在检查是否可以自动变基…">*.*<补全-zh-CN>*.*<renderer.js
+"Choose a base branch">*.*<"选择基础分支">*.*<补全-zh-CN>*.*<renderer.js
+"Choose a resolution for this file">*.*<"为此文件选择解决方式">*.*<补全-zh-CN>*.*<renderer.js
+"Choose a resolution">*.*<"选择解决方式">*.*<补全-zh-CN>*.*<renderer.js
+"Choose a valid token expiration date and time.">*.*<"请选择有效的令牌过期日期和时间。">*.*<补全-zh-CN>*.*<renderer.js
+"Choose another account">*.*<"选择其他账户">*.*<补全-zh-CN>*.*<renderer.js
+"Choose GitHub Copilot">*.*<"选择 GitHub Copilot">*.*<补全-zh-CN>*.*<renderer.js
+"Clear repository account assignments">*.*<"清除仓库账户分配">*.*<补全-zh-CN>*.*<renderer.js
+"Clear">*.*<"清除">*.*<补全-zh-CN>*.*<renderer.js
+"Clone Again">*.*<"重新克隆">*.*<补全-zh-CN>*.*<renderer.js
+"Collapse commit details">*.*<"折叠提交详情">*.*<补全-zh-CN>*.*<renderer.js
+"Collapse description">*.*<"折叠描述">*.*<补全-zh-CN>*.*<renderer.js
+"Commit Filtered Changes?">*.*<"提交筛选后的更改？">*.*<补全-zh-CN>*.*<renderer.js
+"Commit may be misattributed. View warning.">*.*<"提交作者可能归属错误。查看警告。">*.*<补全-zh-CN>*.*<renderer.js
+"Commit Message Rule Failures">*.*<"提交信息规则未通过">*.*<补全-zh-CN>*.*<renderer.js
+"Commit name and email">*.*<"提交者姓名和邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"Commit run stopped">*.*<"提交运行已停止">*.*<补全-zh-CN>*.*<renderer.js
+"Commit with Copilot">*.*<"使用 Copilot 提交">*.*<补全-zh-CN>*.*<renderer.js
+"Commits">*.*<"提交">*.*<补全-zh-CN>*.*<renderer.js
+"Configure Custom Editor…">*.*<"配置自定义编辑器…">*.*<补全-zh-CN>*.*<renderer.js
+"Configure Custom Shell…">*.*<"配置自定义 Shell…">*.*<补全-zh-CN>*.*<renderer.js
+"Configure…">*.*<"配置…">*.*<补全-zh-CN>*.*<renderer.js
+"Conflict state missing during finishConflictedMerge. No merge will be committed.">*.*<"完成冲突合并时缺少冲突状态。将不会提交这次合并。">*.*<补全-zh-CN>*.*<renderer.js
+"Considering both sides of each conflict">*.*<"正在综合考虑每处冲突的双方">*.*<补全-zh-CN>*.*<renderer.js
+"Copied!">*.*<"已复制！">*.*<补全-zh-CN>*.*<renderer.js
+"Copilot groups the selected changes into one or more commits and writes a message for each.">*.*<"Copilot 会把所选更改分成一个或多个提交，并为每个提交撰写信息。">*.*<补全-zh-CN>*.*<renderer.js
+"Copilot is on it…">*.*<"Copilot 正在处理…">*.*<补全-zh-CN>*.*<renderer.js
+"Copilot Settings">*.*<"Copilot 设置">*.*<补全-zh-CN>*.*<renderer.js
+"Copilot will plan your selected changes, and GitHub Desktop will create one or more local commits with their generated messages. Copilot will not edit your files. You can cancel before local acceptance to undo commits created by this run. If Push after committing is enabled, all local commits are kept once pushing starts, even if the push fails.">*.*<"Copilot 会规划您选择的更改，GitHub Desktop 将据此创建一条或多条本地提交并生成提交信息。Copilot 不会编辑您的文件。在本地接受之前，您可以取消，以撤销此次运行创建的提交。如果启用了“提交后推送”，一旦开始推送，即使推送失败，所有本地提交也会保留。">*.*<补全-zh-CN>*.*<renderer.js
+"Could not determine repository type">*.*<"无法确定仓库类型">*.*<补全-zh-CN>*.*<renderer.js
+"Could not find a branch to perform force push">*.*<"找不到可执行强制推送的分支">*.*<补全-zh-CN>*.*<renderer.js
+"Could not find an upstream branch which will be pushed">*.*<"找不到将要推送的上游分支">*.*<补全-zh-CN>*.*<renderer.js
+"Could not list worktrees">*.*<"无法列出工作树">*.*<补全-zh-CN>*.*<renderer.js
+"Could not securely connect to the server, because its certificate is not trusted. Attackers might be trying to steal your information.\n\nTo connect unsafely, which may put your data at risk, you can “Always trust” the certificate and try again.">*.*<"无法安全连接到服务器，因为其证书不受信任。攻击者可能试图窃取您的信息。\n\n若要用不安全的方式连接（可能使数据面临风险），您可以“始终信任”该证书，然后重试。">*.*<补全-zh-CN>*.*<renderer.js
+"Couldn't find the GitHub Copilot App on your machine. Experience agent-driven development built natively on GitHub by">*.*<"在您的电脑上找不到 GitHub Copilot 应用。体验基于 GitHub 原生构建的智能体开发，请">*.*<补全-zh-CN>*.*<renderer.js
+"Couldn't get the repository's description">*.*<"无法获取仓库描述">*.*<补全-zh-CN>*.*<renderer.js
+"Couldn't parse licenses!">*.*<"无法解析许可证！">*.*<补全-zh-CN>*.*<renderer.js
+"Create a Tutorial Repository…">*.*<"创建教程仓库…">*.*<补全-zh-CN>*.*<renderer.js
+"Create an empty commit">*.*<"创建空提交">*.*<补全-zh-CN>*.*<renderer.js
+"Create Branch and Cherry-pick">*.*<"创建分支并拣选">*.*<补全-zh-CN>*.*<renderer.js
+"Create one commit without file changes or Copilot analysis.">*.*<"创建一个不含文件更改或 Copilot 分析的提交。">*.*<补全-zh-CN>*.*<renderer.js
+"creating the fork manually on GitHub">*.*<"在 GitHub 上手动创建分叉">*.*<补全-zh-CN>*.*<renderer.js
+"Creative Commons Attribution license">*.*<"知识共享署名许可">*.*<补全-zh-CN>*.*<renderer.js
+"Cross-referencing related files">*.*<"正在交叉引用相关文件">*.*<补全-zh-CN>*.*<renderer.js
+"Current local expiry:">*.*<"当前本地过期时间：">*.*<补全-zh-CN>*.*<renderer.js
+"Current Worktree">*.*<"当前工作树">*.*<补全-zh-CN>*.*<renderer.js
+"Currently on a detached HEAD">*.*<"当前处于游离 HEAD">*.*<补全-zh-CN>*.*<renderer.js
+"Custom">*.*<"自定义">*.*<补全-zh-CN>*.*<renderer.js
+"Decrease">*.*<"减小">*.*<补全-zh-CN>*.*<renderer.js
+"Delete file">*.*<"删除文件">*.*<补全-zh-CN>*.*<renderer.js
+"Detached HEAD">*.*<"游离 HEAD">*.*<补全-zh-CN>*.*<renderer.js
+"Details">*.*<"详情">*.*<补全-zh-CN>*.*<renderer.js
+"Directory could not be created at this path. You may not have permissions to create a directory here.">*.*<"无法在此路径创建目录。您可能没有在此处创建目录的权限。">*.*<补全-zh-CN>*.*<renderer.js
+"Dismiss this message">*.*<"关闭此消息">*.*<补全-zh-CN>*.*<renderer.js
+"Don’t worry, you can still create the pull request.">*.*<"不用担心，您仍然可以创建拉取请求。">*.*<补全-zh-CN>*.*<renderer.js
+"Done editing global Git identity">*.*<"已完成编辑全局 Git 身份">*.*<补全-zh-CN>*.*<renderer.js
+"Done">*.*<"完成">*.*<补全-zh-CN>*.*<renderer.js
+"downloading GitHub Copilot">*.*<"正在下载 GitHub Copilot">*.*<补全-zh-CN>*.*<renderer.js
+"Draft">*.*<"草稿">*.*<补全-zh-CN>*.*<renderer.js
+"Edit a file">*.*<"编辑文件">*.*<补全-zh-CN>*.*<renderer.js
+"Edit Account Identity">*.*<"编辑账户身份">*.*<补全-zh-CN>*.*<renderer.js
+"Edit global Git identity">*.*<"编辑全局 Git 身份">*.*<补全-zh-CN>*.*<renderer.js
+"Edit this account's identity in">*.*<"在以下位置编辑此账户的身份">*.*<补全-zh-CN>*.*<renderer.js
+"Edit this identity in">*.*<"在以下位置编辑此身份">*.*<补全-zh-CN>*.*<renderer.js
+"either of your GitHub.com nor GitHub Enterprise accounts">*.*<"您的 GitHub.com 或 GitHub Enterprise 账户">*.*<补全-zh-CN>*.*<renderer.js
+"Email address is disallowed. View warning.">*.*<"邮箱地址不被允许。查看警告。">*.*<补全-zh-CN>*.*<renderer.js
+"Email does not appear to be a bot email">*.*<"该邮箱看起来不是机器人邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"Empty commit message">*.*<"空的提交信息">*.*<补全-zh-CN>*.*<renderer.js
+"Enabled">*.*<"已启用">*.*<补全-zh-CN>*.*<renderer.js
+"Entire Agreement. These Application Terms, together with any applicable Privacy Notices, constitutes the entire agreement between you and GitHub and governs your use of the Software, superseding any prior agreements between you and GitHub (including, but not limited to, any prior versions of the Application Terms).">*.*<"完整协议。本应用条款连同任何适用的隐私声明，构成您与 GitHub 之间的完整协议，并约束您对本软件的使用，取代您与 GitHub 之间的任何先前协议（包括但不限于本应用条款的任何先前版本）。">*.*<补全-zh-CN>*.*<renderer.js
+"Entitlement requests">*.*<"权益请求">*.*<补全-zh-CN>*.*<renderer.js
+"Error checking for updates">*.*<"检查更新时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Error installing CLI">*.*<"安装命令行工具时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Error loading licenses">*.*<"加载许可证时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Error parsing updates url">*.*<"解析更新 URL 时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Error setting sign in endpoint">*.*<"设置登录端点时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Error updating priority update status">*.*<"更新优先更新状态时出错">*.*<补全-zh-CN>*.*<renderer.js
+"Expand commit details">*.*<"展开提交详情">*.*<补全-zh-CN>*.*<renderer.js
+"Expand description">*.*<"展开描述">*.*<补全-zh-CN>*.*<renderer.js
+"Expanded">*.*<"已展开">*.*<补全-zh-CN>*.*<renderer.js
+"Experience agent-driven development built natively on GitHub.">*.*<"体验基于 GitHub 原生构建的智能体开发。">*.*<补全-zh-CN>*.*<renderer.js
+"Expiration (local time)">*.*<"过期时间（本地时间）">*.*<补全-zh-CN>*.*<renderer.js
+"Expiration override applied.">*.*<"已应用过期时间覆盖。">*.*<补全-zh-CN>*.*<renderer.js
+"Expired">*.*<"已过期">*.*<补全-zh-CN>*.*<renderer.js
+"Failed ">*.*<"失败的 ">*.*<补全-zh-CN>*.*<renderer.js
+"Failed determining mergeability">*.*<"无法确定是否可合并">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to compute resolution diff">*.*<"无法计算解决差异">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to ignore file(s)">*.*<"无法忽略文件">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to ignore pattern(s)">*.*<"无法忽略模式">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to parse custom integration arguments:">*.*<"无法解析自定义集成参数：">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to populate commit dates">*.*<"无法填充提交日期">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to unlink config lock file">*.*<"无法删除配置锁文件">*.*<补全-zh-CN>*.*<renderer.js
+"Failed to write text to clipboard">*.*<"无法将文本写入剪贴板">*.*<补全-zh-CN>*.*<renderer.js
+"Fake account">*.*<"模拟账户">*.*<补全-zh-CN>*.*<renderer.js
+"File options">*.*<"文件选项">*.*<补全-zh-CN>*.*<renderer.js
+"File resolution options">*.*<"文件解决选项">*.*<补全-zh-CN>*.*<renderer.js
+"Filter repositories">*.*<"筛选仓库">*.*<补全-zh-CN>*.*<renderer.js
+"Finish or cancel before syncing">*.*<"请先完成或取消，然后再同步">*.*<补全-zh-CN>*.*<renderer.js
+"Finish or cancel the assisted commit run before creating a repository in this directory.">*.*<"请先完成或取消辅助提交，然后再在此目录中创建仓库。">*.*<补全-zh-CN>*.*<renderer.js
+"Finishing repository refresh…">*.*<"正在完成仓库刷新…">*.*<补全-zh-CN>*.*<renderer.js
+"Fix all the things">*.*<"全部修复">*.*<补全-zh-CN>*.*<renderer.js
+"Fork Behavior">*.*<"分叉行为">*.*<补全-zh-CN>*.*<renderer.js
+"From your profile">*.*<"来自您的个人资料">*.*<补全-zh-CN>*.*<renderer.js
+"Gathering context…">*.*<"正在收集上下文…">*.*<补全-zh-CN>*.*<renderer.js
+"Generating commit details…">*.*<"正在生成提交详情…">*.*<补全-zh-CN>*.*<renderer.js
+"Git is requesting permission to sign in to this server:">*.*<"Git 正在请求登录此服务器的权限：">*.*<补全-zh-CN>*.*<renderer.js
+"GitHub Desktop is a seamless way to contribute to projects on GitHub and GitHub Enterprise. Sign in below to get started with your existing projects.">*.*<"GitHub Desktop 让您可以顺畅地为 GitHub 和 GitHub Enterprise 上的项目做贡献。在下方登录，开始使用您现有的项目。">*.*<补全-zh-CN>*.*<renderer.js
+"GitHub Desktop manages this repository's commit identity">*.*<"GitHub Desktop 管理此仓库的提交身份">*.*<补全-zh-CN>*.*<renderer.js
+"GitHub Desktop uses the saved identity for this repository's assigned account @">*.*<"GitHub Desktop 使用此仓库所分配账户的已保存身份 @">*.*<补全-zh-CN>*.*<renderer.js
+"GitHub reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Service (or any part thereof) with or without notice. GitHub shall not be liable to you or to any third-party for any price change, suspension or discontinuance of the Service.">*.*<"GitHub 保留随时及不时修改或中止（暂时或永久）本服务（或其任何部分）的权利，无论是否另行通知。对于任何价格变更、服务暂停或中止，GitHub 不对您或任何第三方承担责任。">*.*<补全-zh-CN>*.*<renderer.js
+"Global Git configuration">*.*<"全局 Git 配置">*.*<补全-zh-CN>*.*<renderer.js
+"Global">*.*<"全局">*.*<补全-zh-CN>*.*<renderer.js
+"Governing Law. You agree that these Application Terms and your use of the Software are governed under California law and any dispute related to the Software must be brought in a tribunal of competent jurisdiction located in or near San Francisco, California.">*.*<"适用法律。您同意本应用条款及您对本软件的使用受加利福尼亚州法律管辖，与本软件相关的任何争议必须提交至位于或邻近加利福尼亚州旧金山的有管辖权的法庭。">*.*<补全-zh-CN>*.*<renderer.js
+"Grouping your changes into one or more commits and writing a message for each.">*.*<"正在把您的更改分成一个或多个提交，并为每个提交撰写信息。">*.*<补全-zh-CN>*.*<renderer.js
+"Hands clapping">*.*<"鼓掌">*.*<补全-zh-CN>*.*<renderer.js
+"Hang Tight. Loading pull requests as fast as I can!">*.*<"请稍候，正在尽快加载拉取请求！">*.*<补全-zh-CN>*.*<renderer.js
+"Html syntax icon">*.*<"HTML 语法图标">*.*<补全-zh-CN>*.*<renderer.js
+"Hunk">*.*<"差异块">*.*<补全-zh-CN>*.*<renderer.js
+"In 10 min">*.*<"10 分钟后">*.*<补全-zh-CN>*.*<renderer.js
+"In 62 min">*.*<"62 分钟后">*.*<补全-zh-CN>*.*<renderer.js
+"Increase">*.*<"增大">*.*<补全-zh-CN>*.*<renderer.js
+"Initial commit">*.*<"初始提交">*.*<补全-zh-CN>*.*<renderer.js
+"Input">*.*<"输入">*.*<补全-zh-CN>*.*<renderer.js
+"Install a text editor">*.*<"安装文本编辑器">*.*<补全-zh-CN>*.*<renderer.js
+"Invalid protocol">*.*<"无效的协议">*.*<补全-zh-CN>*.*<renderer.js
+"Invalid URL">*.*<"无效的 URL">*.*<补全-zh-CN>*.*<renderer.js
+"its tracked branch.">*.*<"其跟踪分支。">*.*<补全-zh-CN>*.*<renderer.js
+"Keep file">*.*<"保留文件">*.*<补全-zh-CN>*.*<renderer.js
+"Keeping modified file">*.*<"保留已修改的文件">*.*<补全-zh-CN>*.*<renderer.js
+"Learn about submodules.">*.*<"了解子模块。">*.*<补全-zh-CN>*.*<renderer.js
+"Learn more about commit attribution">*.*<"进一步了解提交归属">*.*<补全-zh-CN>*.*<renderer.js
+"Learn more about commit signing.">*.*<"进一步了解提交签名。">*.*<补全-zh-CN>*.*<renderer.js
+"Learn more about GitHub Copilot">*.*<"进一步了解 GitHub Copilot">*.*<补全-zh-CN>*.*<renderer.js
+"Loading Copilot usage…">*.*<"正在加载 Copilot 用量…">*.*<补全-zh-CN>*.*<renderer.js
+"Loading Git configuration...">*.*<"正在加载 Git 配置...">*.*<补全-zh-CN>*.*<renderer.js
+"Local commit run">*.*<"本地提交运行">*.*<补全-zh-CN>*.*<renderer.js
+"Locate…">*.*<"定位…">*.*<补全-zh-CN>*.*<renderer.js
+"Login">*.*<"登录">*.*<补全-zh-CN>*.*<renderer.js
+"Looking for related context">*.*<"正在查找相关上下文">*.*<补全-zh-CN>*.*<renderer.js
+"Make a commit">*.*<"进行一次提交">*.*<补全-zh-CN>*.*<renderer.js
+"Manage authorship for external applications">*.*<"管理外部应用的作者信息">*.*<补全-zh-CN>*.*<renderer.js
+"Manage Repositories…">*.*<"管理仓库…">*.*<补全-zh-CN>*.*<renderer.js
+"Manual conflict">*.*<"手动冲突">*.*<补全-zh-CN>*.*<renderer.js
+"Modified">*.*<"已修改">*.*<补全-zh-CN>*.*<renderer.js
+"Name is invalid, it consists only of disallowed characters.">*.*<"名称无效，它只包含不允许的字符。">*.*<补全-zh-CN>*.*<renderer.js
+"Needs a valid name and email">*.*<"需要有效的姓名和邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"New files">*.*<"新文件">*.*<补全-zh-CN>*.*<renderer.js
+"No account found for endpoint">*.*<"未找到该端点的账户">*.*<补全-zh-CN>*.*<renderer.js
+"No avatar url returned from API">*.*<"API 未返回头像 URL">*.*<补全-zh-CN>*.*<renderer.js
+"No Copilot resolution available">*.*<"没有可用的 Copilot 解决方案">*.*<补全-zh-CN>*.*<renderer.js
+"No Copilot usage data available yet.">*.*<"尚无 Copilot 用量数据。">*.*<补全-zh-CN>*.*<renderer.js
+"No models available">*.*<"没有可用的模型">*.*<补全-zh-CN>*.*<renderer.js
+"No repositories match your filter.">*.*<"没有仓库符合筛选条件。">*.*<补全-zh-CN>*.*<renderer.js
+"No usage limit">*.*<"无用量限制">*.*<补全-zh-CN>*.*<renderer.js
+"One or more rules">*.*<"一条或多条规则">*.*<补全-zh-CN>*.*<renderer.js
+"Only continue if you recognize and trust this server.">*.*<"仅在您认识并信任此服务器时继续。">*.*<补全-zh-CN>*.*<renderer.js
+"open a pull request, ">*.*<"打开拉取请求， ">*.*<补全-zh-CN>*.*<renderer.js
+"Open Details for more information.">*.*<"打开详情以了解更多信息。">*.*<补全-zh-CN>*.*<renderer.js
+"Open Editor">*.*<"打开编辑器">*.*<补全-zh-CN>*.*<renderer.js
+"Open Pull Request">*.*<"打开拉取请求">*.*<补全-zh-CN>*.*<renderer.js
+"Open Your Card">*.*<"打开您的贺卡">*.*<补全-zh-CN>*.*<renderer.js
+"Ordinary requests refresh within 10 minutes of expiry. Copilot session creation refreshes within 61 minutes and 1 second. Renewal happens when authenticated work next requests a token.">*.*<"普通请求会在过期前 10 分钟内刷新。创建 Copilot 会话会在 61 分 1 秒内刷新。续期发生在已登录的操作下次请求令牌时。">*.*<补全-zh-CN>*.*<renderer.js
+"Original expiration restored.">*.*<"已恢复原始过期时间。">*.*<补全-zh-CN>*.*<renderer.js
+"Original expiry:">*.*<"原始过期时间：">*.*<补全-zh-CN>*.*<renderer.js
+"Output">*.*<"输出">*.*<补全-zh-CN>*.*<renderer.js
+"Overage allowed with exhausted quota">*.*<"额度用尽后允许超额">*.*<补全-zh-CN>*.*<renderer.js
+"Overage">*.*<"超额">*.*<补全-zh-CN>*.*<renderer.js
+"Partially checked check list">*.*<"部分勾选的清单">*.*<补全-zh-CN>*.*<renderer.js
+"Path to executable">*.*<"可执行文件路径">*.*<补全-zh-CN>*.*<renderer.js
+"path to GitHub Copilot.app">*.*<"GitHub Copilot.app 的路径">*.*<补全-zh-CN>*.*<renderer.js
+"People with discussion bubbles overhead">*.*<"上方有对话气泡的人们">*.*<补全-zh-CN>*.*<renderer.js
+"Premium requests / AI credits">*.*<"高级请求 / AI 额度">*.*<补全-zh-CN>*.*<renderer.js
+"Premium requests">*.*<"高级请求">*.*<补全-zh-CN>*.*<renderer.js
+"Previous Tags">*.*<"以前的标签">*.*<补全-zh-CN>*.*<renderer.js
+"Publish to GitHub">*.*<"发布到 GitHub">*.*<补全-zh-CN>*.*<renderer.js
+"Publishing will “push”, or upload, your commits to this branch of your repository on GitHub. Publish using the third button in the top bar.">*.*<"发布会把您的提交“推送”（上传）到 GitHub 上此仓库的该分支。请使用顶部栏的第三个按钮进行发布。">*.*<补全-zh-CN>*.*<renderer.js
+"Pull request markdown body">*.*<"拉取请求 Markdown 正文">*.*<补全-zh-CN>*.*<renderer.js
+"Push after committing">*.*<"提交后推送">*.*<补全-zh-CN>*.*<renderer.js
+"Push, pull, fetch options">*.*<"推送、拉取、获取选项">*.*<补全-zh-CN>*.*<renderer.js
+"Rate limit preset">*.*<"速率限制预设">*.*<补全-zh-CN>*.*<renderer.js
+"Reading recent commit history">*.*<"正在读取最近的提交历史">*.*<补全-zh-CN>*.*<renderer.js
+"Reasoning">*.*<"推理">*.*<补全-zh-CN>*.*<renderer.js
+"Rebasing">*.*<"正在变基">*.*<补全-zh-CN>*.*<renderer.js
+"Recent">*.*<"最近">*.*<补全-zh-CN>*.*<renderer.js
+"Recovery needs attention before you can continue.">*.*<"需要先处理恢复问题，然后才能继续。">*.*<补全-zh-CN>*.*<renderer.js
+"Refresh the list of pull requests">*.*<"刷新拉取请求列表">*.*<补全-zh-CN>*.*<renderer.js
+"Refresh the repository before continuing.">*.*<"请先刷新仓库，然后再继续。">*.*<补全-zh-CN>*.*<renderer.js
+"Reload details">*.*<"重新加载详情">*.*<补全-zh-CN>*.*<renderer.js
+"Remaining percentage">*.*<"剩余百分比">*.*<补全-zh-CN>*.*<renderer.js
+"Remove Missing Worktree">*.*<"移除缺失的工作树">*.*<补全-zh-CN>*.*<renderer.js
+"Removed">*.*<"已删除">*.*<补全-zh-CN>*.*<renderer.js
+"Repository account">*.*<"仓库账户">*.*<补全-zh-CN>*.*<renderer.js
+"Repository Settings…">*.*<"仓库设置…">*.*<补全-zh-CN>*.*<renderer.js
+"Reset date">*.*<"重置日期">*.*<补全-zh-CN>*.*<renderer.js
+"Reset override">*.*<"重置覆盖">*.*<补全-zh-CN>*.*<renderer.js
+"Resize handle">*.*<"调整大小手柄">*.*<补全-zh-CN>*.*<renderer.js
+"Resolve all conflicts before continuing">*.*<"继续之前请解决所有冲突">*.*<补全-zh-CN>*.*<renderer.js
+"Retry push">*.*<"重试推送">*.*<补全-zh-CN>*.*<renderer.js
+"Retry refresh">*.*<"重试刷新">*.*<补全-zh-CN>*.*<renderer.js
+"Retry rollback">*.*<"重试回滚">*.*<补全-zh-CN>*.*<renderer.js
+"Return to In Progress Tutorial">*.*<"返回进行中的教程">*.*<补全-zh-CN>*.*<renderer.js
+"Reviewing the changes from each side">*.*<"正在审阅双方的更改">*.*<补全-zh-CN>*.*<renderer.js
+"Rules">*.*<"规则">*.*<补全-zh-CN>*.*<renderer.js
+"Select a base branch above.">*.*<"请在上方选择基础分支。">*.*<补全-zh-CN>*.*<renderer.js
+"Select a signed-in account.">*.*<"请选择已登录的账户。">*.*<补全-zh-CN>*.*<renderer.js
+"Select all">*.*<"全选">*.*<补全-zh-CN>*.*<renderer.js
+"Select none">*.*<"全不选">*.*<补全-zh-CN>*.*<renderer.js
+"Server stack with cloud">*.*<"带云的服务器堆叠">*.*<补全-zh-CN>*.*<renderer.js
+"Session limits">*.*<"会话限制">*.*<补全-zh-CN>*.*<renderer.js
+"Settings → Copilot">*.*<"设置 → Copilot">*.*<补全-zh-CN>*.*<renderer.js
+"Show Copilot model credit costs">*.*<"显示 Copilot 模型额度消耗">*.*<补全-zh-CN>*.*<renderer.js
+"Show credit costs">*.*<"显示额度消耗">*.*<补全-zh-CN>*.*<renderer.js
+"Showing changes from">*.*<"显示来自以下位置的更改">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to an account to configure its commit identity.">*.*<"登录账户以配置其提交身份。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to an account with a Copilot license to configure Copilot settings.">*.*<"登录拥有 Copilot 许可的账户以配置 Copilot 设置。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to an account with a refreshable token to test expiration.">*.*<"登录拥有可刷新令牌的账户以测试过期时间。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign In to GitHub Enterprise">*.*<"登录 GitHub Enterprise">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to GitHub.com or GitHub Enterprise to access your repositories.">*.*<"登录 GitHub.com 或 GitHub Enterprise 以访问您的仓库。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to this repository's account once to initialize its commit identity.">*.*<"登录此仓库的账户一次，以初始化其提交身份。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign in to your GitHub.com account to publish your repository.">*.*<"登录您的 GitHub.com 账户以发布仓库。">*.*<补全-zh-CN>*.*<renderer.js
+"Sign out">*.*<"退出登录">*.*<补全-zh-CN>*.*<renderer.js
+"Signed out">*.*<"已退出登录">*.*<补全-zh-CN>*.*<renderer.js
+"Single ">*.*<"单个 ">*.*<补全-zh-CN>*.*<renderer.js
+"Start">*.*<"开始">*.*<补全-zh-CN>*.*<renderer.js
+"Suggested actions for this branch">*.*<"此分支的建议操作">*.*<补全-zh-CN>*.*<renderer.js
+"Support details">*.*<"支持详情">*.*<补全-zh-CN>*.*<renderer.js
+"Terminal window">*.*<"终端窗口">*.*<补全-zh-CN>*.*<renderer.js
+"Test Copilot Snapshot Card">*.*<"测试 Copilot 用量卡片">*.*<补全-zh-CN>*.*<renderer.js
+"Test Token Expiration">*.*<"测试令牌过期">*.*<补全-zh-CN>*.*<renderer.js
+"Thanks so much for all your hard work on GitHub Desktop">*.*<"非常感谢您为 GitHub Desktop 付出的努力">*.*<补全-zh-CN>*.*<renderer.js
+"The commit author email">*.*<"提交作者邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"The currently checked out branch is">*.*<"当前检出的分支是">*.*<补全-zh-CN>*.*<renderer.js
+"The email in your account's managed commit identity (">*.*<"您账户的托管提交身份中的邮箱（">*.*<补全-zh-CN>*.*<renderer.js
+"The names GitHub, GitHub Desktop, GitHub for Mac, GitHub for Windows, Atom, the Octocat, and related GitHub logos and/or stylized names are trademarks of GitHub. You agree not to display or use these trademarks in any manner without GitHub's prior, written permission, except as allowed by GitHub's Logos and Usage Policy:">*.*<"GitHub、GitHub Desktop、GitHub for Mac、GitHub for Windows、Atom、Octocat 以及相关的 GitHub 标志和/或风格化名称均为 GitHub 的商标。未经 GitHub 事先书面许可，您同意不以任何方式展示或使用这些商标，但 GitHub 标志与使用政策允许的情形除外：">*.*<补全-zh-CN>*.*<renderer.js
+"The repositories use">*.*<"这些仓库使用">*.*<补全-zh-CN>*.*<renderer.js
+"The selected changes or commit options changed. Review your selection and try again.">*.*<"所选更改或提交选项已变化。请检查选择后重试。">*.*<补全-zh-CN>*.*<renderer.js
+"The Software may collect personal information. You may control what information the Software collects in the settings panel. If the Software does collect personal information on GitHub's behalf, GitHub will process that information in accordance with the">*.*<"本软件可能会收集个人信息。您可以在设置面板中控制本软件收集哪些信息。如果本软件代表 GitHub 收集个人信息，GitHub 将按照以下规定处理这些信息：">*.*<补全-zh-CN>*.*<renderer.js
+"There are uncommitted changes in this repository">*.*<"此仓库中有未提交的更改">*.*<补全-zh-CN>*.*<renderer.js
+"These arguments are not valid.">*.*<"这些参数无效。">*.*<补全-zh-CN>*.*<renderer.js
+"This account does not have a refreshable token. Sign in again with short-lived tokens enabled to test expiration.">*.*<"此账户没有可刷新的令牌。请在启用短期令牌后重新登录，以测试过期时间。">*.*<补全-zh-CN>*.*<renderer.js
+"This account is signed out. GitHub Desktop continues using the saved identity. Sign in to check whether this email is attributed to this account on GitHub.">*.*<"此账户已退出登录。GitHub Desktop 会继续使用已保存的身份。请登录以检查此邮箱是否归属 GitHub 上的该账户。">*.*<补全-zh-CN>*.*<renderer.js
+"This commit message">*.*<"此提交信息">*.*<补全-zh-CN>*.*<renderer.js
+"This diff contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.">*.*<"此差异包含双向 Unicode 文本，其解释或编译结果可能与下方显示的不同。要检查，请在能显示隐藏 Unicode 字符的编辑器中打开该文件。">*.*<补全-zh-CN>*.*<renderer.js
+"This directory appears to be a bare repository. Bare repositories are not currently supported.">*.*<"此目录看起来是一个裸仓库。目前不支持裸仓库。">*.*<补全-zh-CN>*.*<renderer.js
+"This email address is disallowed">*.*<"此邮箱地址不被允许">*.*<补全-zh-CN>*.*<renderer.js
+"This path does not appear to be a valid executable.">*.*<"此路径似乎不是有效的可执行文件。">*.*<补全-zh-CN>*.*<renderer.js
+"This repository uses">*.*<"此仓库使用">*.*<补全-zh-CN>*.*<renderer.js
+"This submodule change cannot be added to a commit in this repository because it contains changes that have not been committed.">*.*<"无法将此子模块更改加入此仓库的提交，因为它包含尚未提交的更改。">*.*<补全-zh-CN>*.*<renderer.js
+"This submodule changed its commit from">*.*<"此子模块的提交已从">*.*<补全-zh-CN>*.*<renderer.js
+"This will discard changes and they will be unrecoverable.">*.*<"这将丢弃更改，且无法恢复。">*.*<补全-zh-CN>*.*<renderer.js
+"Throw It Away">*.*<"扔掉">*.*<补全-zh-CN>*.*<renderer.js
+"Tip is in unknown state. Cherry-pick aborted.">*.*<"当前分支处于未知状态。拣选已中止。">*.*<补全-zh-CN>*.*<renderer.js
+"Tip is not in a valid state, which is required to initialize the merge operation">*.*<"当前分支不处于有效状态，无法初始化合并操作">*.*<补全-zh-CN>*.*<renderer.js
+"Tip is not in a valid state, which is required to start the cherry-pick flow.">*.*<"当前分支不处于有效状态，无法开始拣选流程。">*.*<补全-zh-CN>*.*<renderer.js
+"Tip is not in a valid state, which is required to start the merge operation">*.*<"当前分支不处于有效状态，无法开始合并操作">*.*<补全-zh-CN>*.*<renderer.js
+"Tip is not in a valid state, which is required to start the rebase flow">*.*<"当前分支不处于有效状态，无法开始变基流程">*.*<补全-zh-CN>*.*<renderer.js
+"To the extent the terms of the licenses applicable to open source components require GitHub to make an offer to provide source code in connection with the Software, such offer is hereby made, and you may exercise it by contacting GitHub:">*.*<"在适用于开源组件的许可证条款要求 GitHub 就本软件提供源代码的范围内，GitHub 特此提出该要约，您可以通过联系 GitHub 来行使：">*.*<补全-zh-CN>*.*<renderer.js
+"Toggle password visibility">*.*<"切换密码可见性">*.*<补全-zh-CN>*.*<renderer.js
+"Token-based billing">*.*<"按令牌计费">*.*<补全-zh-CN>*.*<renderer.js
+"Trust Repository">*.*<"信任仓库">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to change test token expiration">*.*<"无法更改测试令牌过期时间">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to change token expiration. See the log for details.">*.*<"无法更改令牌过期时间。详情请查看日志。">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to determine repository type">*.*<"无法确定仓库类型">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to load the diff for this file.">*.*<"无法加载此文件的差异。">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to read test token expiration">*.*<"无法读取测试令牌过期时间">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to read token expiration. See the log for details.">*.*<"无法读取令牌过期时间。详情请查看日志。">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to reorder. Reordering replays all commits up to the last one required for the reorder. A merge commit cannot exist among those commits.">*.*<"无法重新排序。重新排序会重放直至本次排序所需的最后一次提交。这些提交中不能存在合并提交。">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to resolve repository creation destination">*.*<"无法确定仓库创建的目标位置">*.*<补全-zh-CN>*.*<renderer.js
+"Unable to squash. Squashing replays all commits up to the last one required for the squash. A merge commit cannot exist among those commits.">*.*<"无法压缩。压缩会重放直至本次压缩所需的最后一次提交。这些提交中不能存在合并提交。">*.*<补全-zh-CN>*.*<renderer.js
+"Unassigned">*.*<"未分配">*.*<补全-zh-CN>*.*<renderer.js
+"Unavailable">*.*<"不可用">*.*<补全-zh-CN>*.*<renderer.js
+"Uncaught exception">*.*<"未捕获的异常">*.*<补全-zh-CN>*.*<renderer.js
+"Unknown">*.*<"未知">*.*<补全-zh-CN>*.*<renderer.js
+"Unless otherwise agreed to in writing with GitHub, your agreement with GitHub will always include, at a minimum, these Application Terms. Open source software licenses for the Software's source code constitute separate written agreements. To the limited extent that the open source software licenses expressly supersede these Application Terms, the open source licenses govern your agreement with GitHub for the use of the Software or specific included components of the Software.">*.*<"除非与 GitHub 另有书面约定，您与 GitHub 的协议始终至少包括本应用条款。本软件源代码的开源软件许可证构成单独的书面协议。在开源软件许可证明确取代本应用条款的有限范围内，开源许可证约束您与 GitHub 之间就使用本软件或其中特定组件达成的协议。">*.*<补全-zh-CN>*.*<renderer.js
+"Unlimited">*.*<"无限制">*.*<补全-zh-CN>*.*<renderer.js
+"Unselecting a repository assigned to @">*.*<"正在取消分配给 @ 的仓库">*.*<补全-zh-CN>*.*<renderer.js
+"Unsupported key">*.*<"不支持的按键">*.*<补全-zh-CN>*.*<renderer.js
+"Update author email">*.*<"更新作者邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"Update Email">*.*<"更新邮箱">*.*<补全-zh-CN>*.*<renderer.js
+"Usage allowed with exhausted quota">*.*<"额度用尽后仍允许使用">*.*<补全-zh-CN>*.*<renderer.js
+"Use account">*.*<"使用账户">*.*<补全-zh-CN>*.*<renderer.js
+"Use Copilot to suggest resolutions for conflicted files">*.*<"使用 Copilot 为冲突文件建议解决方案">*.*<补全-zh-CN>*.*<renderer.js
+"Use current file">*.*<"使用当前文件">*.*<补全-zh-CN>*.*<renderer.js
+"Use incoming file">*.*<"使用传入文件">*.*<补全-zh-CN>*.*<renderer.js
+"Use these identities as Git defaults for repositories tracked by GitHub Desktop, including linked worktrees. Repository-specific Git settings still take precedence. When off, only GitHub Desktop uses these identities.">*.*<"将这些身份用作 GitHub Desktop 所跟踪仓库（包括关联工作树）的 Git 默认值。仓库特定的 Git 设置仍然优先。关闭后，只有 GitHub Desktop 会使用这些身份。">*.*<补全-zh-CN>*.*<renderer.js
+"Used requests">*.*<"已用请求">*.*<补全-zh-CN>*.*<renderer.js
+"Using Copilot's merged resolution">*.*<"使用 Copilot 的合并方案">*.*<补全-zh-CN>*.*<renderer.js
+"Version">*.*<"版本">*.*<补全-zh-CN>*.*<renderer.js
+"View check details">*.*<"查看检查详情">*.*<补全-zh-CN>*.*<renderer.js
+"View commit author information">*.*<"查看提交作者信息">*.*<补全-zh-CN>*.*<renderer.js
+"View Pull Request on GitHub">*.*<"在 GitHub 上查看拉取请求">*.*<补全-zh-CN>*.*<renderer.js
+"We will help you contribute to the">*.*<"我们将帮助您向以下目标贡献：">*.*<补全-zh-CN>*.*<renderer.js
+"Weekly limits">*.*<"每周限制">*.*<补全-zh-CN>*.*<renderer.js
+"Write the commit summary and description yourself.">*.*<"自行编写提交摘要和描述。">*.*<补全-zh-CN>*.*<renderer.js
+"You are not signed in to any accounts.">*.*<"您尚未登录任何账户。">*.*<补全-zh-CN>*.*<renderer.js
+"You can try ">*.*<"您可以尝试 ">*.*<补全-zh-CN>*.*<renderer.js
+"You have changes in progress. Undoing the commit might result in some of these changes being lost. Do you want to continue anyway?">*.*<"您有进行中的更改。撤销该提交可能会丢失其中一些更改。仍要继续吗？">*.*<补全-zh-CN>*.*<renderer.js
+"Your commit author email does not meet this repository's rules.">*.*<"您的提交作者邮箱不符合此仓库的规则。">*.*<补全-zh-CN>*.*<renderer.js
+"Your commits will be wrongly attributed. ">*.*<"您的提交将被错误归属。 ">*.*<补全-zh-CN>*.*<renderer.js
+` ${(0,Xc.Z)(n)} conflicted ${s}`>*.*<` ${(0,Xc.Z)(n)} 个冲突${s}`>*.*<补全-zh-CN>*.*<renderer.js
+` ${ft(n)} behind `>*.*<` 落后 ${ft(n)} `>*.*<补全-zh-CN>*.*<renderer.js
+` ${ft(t)} ahead of `>*.*<` 领先 ${ft(t)} `>*.*<补全-zh-CN>*.*<renderer.js
+` ${n} conflicted ${s}`>*.*<` ${n} 个冲突${s}`>*.*<补全-zh-CN>*.*<renderer.js
+` for ${this.props.user.name}`>*.*<`（${this.props.user.name}）`>*.*<补全-zh-CN>*.*<renderer.js
+` from ${n}`>*.*<` 来自 ${n}`>*.*<补全-zh-CN>*.*<renderer.js
+` from ${t}`>*.*<` 来自 ${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`, but you can bypass ${1===i?"it":"them"}. Proceed with caution!`>*.*<`, 但您可以绕过${1===i?"它":"它们"}。请谨慎操作！`>*.*<补全-zh-CN>*.*<renderer.js
+`…and ${t.length-6} more`>*.*<`…以及另外 ${t.length-6} 项`>*.*<补全-zh-CN>*.*<renderer.js
+`(${e} applied)`>*.*<`（已应用 ${e} 个）`>*.*<补全-zh-CN>*.*<renderer.js
+`@${s.login} (signed out)`>*.*<`@${s.login}（已退出登录）`>*.*<补全-zh-CN>*.*<renderer.js
+`@${s.login} (Signed out)`>*.*<`@${s.login}（已退出登录）`>*.*<补全-zh-CN>*.*<renderer.js
+`@${s.login} (this account)`>*.*<`@${s.login}（此账户）`>*.*<补全-zh-CN>*.*<renderer.js
+`${"Reorder".toLowerCase()} commit`>*.*<`${"重新排序".toLowerCase()}提交`>*.*<补全-zh-CN>*.*<renderer.js
+`${"Squash".toLowerCase()} commit`>*.*<`${"压缩".toLowerCase()}提交`>*.*<补全-zh-CN>*.*<renderer.js
+`${av(o)} model. ${a}`>*.*<`${av(o)} 模型。${a}`>*.*<补全-zh-CN>*.*<renderer.js
+`${e.name} (default)`>*.*<`${e.name}（默认）`>*.*<补全-zh-CN>*.*<renderer.js
+`${e} (default)`>*.*<`${e}（默认）`>*.*<补全-zh-CN>*.*<renderer.js
+`${e} commit${e>1?"s":""}`>*.*<`${e} 个提交`>*.*<补全-zh-CN>*.*<renderer.js
+`${i.length} suggestions`>*.*<`${i.length} 条建议`>*.*<补全-zh-CN>*.*<renderer.js
+`${n}. A check run cannot be re-run if the check is more than one month old,\n          the check or its dependent has not completed, or the check is not configured to be\n          re-run.`>*.*<`${n}。如果检查已超过一个月、检查或其依赖项尚未完成，或未配置为可重新运行，则无法重新运行。`>*.*<补全-zh-CN>*.*<renderer.js
+`${o} commit${o>1?"s":""}`>*.*<`${o} 个提交`>*.*<补全-zh-CN>*.*<renderer.js
+`${o} pull request on GitHub${r&&r.endpoint!==(0,gt.Qr)()?" Enterprise":""}.`>*.*<`GitHub${r&&r.endpoint!==(0,gt.Qr)()?" 企业版":""} 上的 ${o} 个拉取请求。`>*.*<补全-zh-CN>*.*<renderer.js
+`${o} Pull Request`>*.*<`${o} 拉取请求`>*.*<补全-zh-CN>*.*<renderer.js
+`${p.length} levels`>*.*<`${p.length} 个级别`>*.*<补全-zh-CN>*.*<renderer.js
+`${r} pull request${1===r?"":"s"} found`>*.*<`找到 ${r} 个拉取请求`>*.*<补全-zh-CN>*.*<renderer.js
+`${s!==n.length?`${(0,Xc.Z)(s)} of `:""}\n    ${(0,Xc.Z)(n.length)} changed file${Zm(n.length)}`>*.*<`${s!==n.length?`其中 ${(0,Xc.Z)(s)} 个，共 `:""}\n    ${(0,Xc.Z)(n.length)} 个已更改文件`>*.*<补全-zh-CN>*.*<renderer.js
+`${t.slice(0,-1).join(", ")}, and ${e}`>*.*<`${t.slice(0,-1).join("、")}和 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`${t[0]} and ${t[1]}`>*.*<`${t[0]}和 ${t[1]}`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} • Draft`>*.*<`${t} • 草稿`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} Alias`>*.*<`${t} 别名`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} conflicts`>*.*<`${t} 个冲突`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} in progress`>*.*<`正在${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} models`>*.*<`${t} 个模型`>*.*<补全-zh-CN>*.*<renderer.js
+`${t} Repository Alias`>*.*<`${t} 仓库别名`>*.*<补全-zh-CN>*.*<renderer.js
+`${t}% quota used`>*.*<`已使用 ${t}% 额度`>*.*<补全-zh-CN>*.*<renderer.js
+`${this.props.description} width ${t}. Set to ${this.getResizePercentage()}%`>*.*<`${this.props.description}宽度 ${t}。设为 ${this.getResizePercentage()}%`>*.*<补全-zh-CN>*.*<renderer.js
+`${this.rebaseKind.toLowerCase()} commit`>*.*<`${this.rebaseKind.toLowerCase()}提交`>*.*<补全-zh-CN>*.*<renderer.js
+`${this.state.actionInProgress??"Pull, push, or fetch"} complete`>*.*<`${this.state.actionInProgress??"拉取、推送或获取"}完成`>*.*<补全-zh-CN>*.*<renderer.js
+`A branch named ${e} already exists.`>*.*<`名为 ${e} 的分支已存在。`>*.*<补全-zh-CN>*.*<renderer.js
+`Abort ${e}`>*.*<`中止 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Abort ${m}`>*.*<`中止 ${m}`>*.*<补全-zh-CN>*.*<renderer.js
+`Abort ${o}`>*.*<`中止 ${o}`>*.*<补全-zh-CN>*.*<renderer.js
+`Actions for @${e.login}`>*.*<`@${e.login} 的操作`>*.*<补全-zh-CN>*.*<renderer.js
+`Added ${t.username}`>*.*<`已添加 ${t.username}`>*.*<补全-zh-CN>*.*<renderer.js
+`after commit ${t}`>*.*<`在提交 ${t} 之后`>*.*<补全-zh-CN>*.*<renderer.js
+`Ahead (${(0,Xc.Z)(e.aheadBehind.ahead)})`>*.*<`领先（${(0,Xc.Z)(e.aheadBehind.ahead)}）`>*.*<补全-zh-CN>*.*<renderer.js
+`Analyzing ${e}`>*.*<`正在分析 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Another model with the identifier '${e}' already exists.`>*.*<`标识符为 '${e}' 的模型已存在。`>*.*<补全-zh-CN>*.*<renderer.js
+`Arguments must include the target path placeholder (${Gy.iQ}).`>*.*<`参数必须包含目标路径占位符（${Gy.iQ}）。`>*.*<补全-zh-CN>*.*<renderer.js
+`Avatar for ${t.name||t.email}`>*.*<`${t.name||t.email} 的头像`>*.*<补全-zh-CN>*.*<renderer.js
+`before commit ${t+1}`>*.*<`在提交 ${t+1} 之前`>*.*<补全-zh-CN>*.*<renderer.js
+`Behind (${(0,Xc.Z)(e.aheadBehind.behind)})`>*.*<`落后（${(0,Xc.Z)(e.aheadBehind.behind)}）`>*.*<补全-zh-CN>*.*<renderer.js
+`Branch name '${e}' is restricted by repo rules.`>*.*<`分支名 '${e}' 受仓库规则限制。`>*.*<补全-zh-CN>*.*<renderer.js
+`Bring my changes to ${e.name}`>*.*<`把我的更改带到 ${e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Checking out ${s.target}`>*.*<`正在检出 ${s.target}`>*.*<补全-zh-CN>*.*<renderer.js
+`Checks: ${(0,fl.s5)(e.conclusion)}`>*.*<`检查：${(0,fl.s5)(e.conclusion)}`>*.*<补全-zh-CN>*.*<renderer.js
+`CLI action ${t.kind} failed`>*.*<`命令行操作 ${t.kind} 失败`>*.*<补全-zh-CN>*.*<renderer.js
+`Confirm Abort ${e}`>*.*<`确认中止 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Continue ${m}`>*.*<`继续 ${m}`>*.*<补全-zh-CN>*.*<renderer.js
+`Continue ${o}`>*.*<`继续 ${o}`>*.*<补全-zh-CN>*.*<renderer.js
+`Copy the full${n} SHA`>*.*<`复制完整的${n} SHA`>*.*<补全-zh-CN>*.*<renderer.js
+`Could not find user with username ${e.username}`>*.*<`找不到用户名为 ${e.username} 的用户`>*.*<补全-zh-CN>*.*<renderer.js
+`Could not read root .gitignore: ${e}`>*.*<`无法读取根目录 .gitignore：${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Current worktree is ${i}`>*.*<`当前工作树是 ${i}`>*.*<补全-zh-CN>*.*<renderer.js
+`Deleting file (deleted on ${s??"incoming branch"})`>*.*<`正在删除文件（在 ${s??"传入分支"} 上被删除）`>*.*<补全-zh-CN>*.*<renderer.js
+`Deleting file (deleted on ${t??"current branch"})`>*.*<`正在删除文件（在 ${t??"当前分支"} 上被删除）`>*.*<补全-zh-CN>*.*<renderer.js
+`Discard ${e.length} Selected Changes`>*.*<`丢弃 ${e.length} 个所选更改`>*.*<补全-zh-CN>*.*<renderer.js
+`Download ${Kf.e.name}`>*.*<`下载 ${Kf.e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Edit ${e.name}`>*.*<`编辑 ${e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Edit ${t}`>*.*<`编辑 ${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Email: ${e.email}`>*.*<`邮箱：${e.email}`>*.*<补全-zh-CN>*.*<renderer.js
+`Enter passphrase for key '${this.props.keyPath}':`>*.*<`请输入密钥 '${this.props.keyPath}' 的口令：`>*.*<补全-zh-CN>*.*<renderer.js
+`Enter password for '${this.props.username}':`>*.*<`请输入 '${this.props.username}' 的密码：`>*.*<补全-zh-CN>*.*<renderer.js
+`Error adding BYOK Copilot provider '${e.name}'`>*.*<`添加 BYOK Copilot 提供商 '${e.name}' 时出错`>*.*<补全-zh-CN>*.*<renderer.js
+`Error deleting BYOK Copilot provider '${e}'`>*.*<`删除 BYOK Copilot 提供商 '${e}' 时出错`>*.*<补全-zh-CN>*.*<renderer.js
+`Error saving generic git credentials: ${t}@${e}`>*.*<`保存通用 Git 凭据时出错：${t}@${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Error updating BYOK Copilot provider '${e.name}'`>*.*<`更新 BYOK Copilot 提供商 '${e.name}' 时出错`>*.*<补全-zh-CN>*.*<renderer.js
+`Error: user ${n.username} not found`>*.*<`错误：未找到用户 ${n.username}`>*.*<补全-zh-CN>*.*<renderer.js
+`Failed to create intermediate directories to ${$f}`>*.*<`无法创建通往 ${$f} 的中间目录`>*.*<补全-zh-CN>*.*<renderer.js
+`Failed to fetch avatar token: ${e}`>*.*<`无法获取头像令牌：${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Failed to load metadata for path '${e}'`>*.*<`无法加载路径 '${e}' 的元数据`>*.*<补全-zh-CN>*.*<renderer.js
+`Failed to remove file at ${$f}. Authorization of GitHub Desktop Helper is required.`>*.*<`无法删除 ${$f} 处的文件。需要授权 GitHub Desktop Helper。`>*.*<补全-zh-CN>*.*<renderer.js
+`Failed to symlink ${Wf} to ${$f}`>*.*<`无法把 ${Wf} 符号链接到 ${$f}`>*.*<补全-zh-CN>*.*<renderer.js
+`Fetch ${t}`>*.*<`获取 ${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`File does not exist on ${e}.`>*.*<`文件在 ${e} 上不存在。`>*.*<补全-zh-CN>*.*<renderer.js
+`Force push ${t}`>*.*<`强制推送 ${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Fork creation through API failed (${e})`>*.*<`通过 API 创建分叉失败（${e}）`>*.*<补全-zh-CN>*.*<renderer.js
+`Ignore ${c.length} Selected Files (Add to .gitignore)`>*.*<`忽略 ${c.length} 个所选文件（添加到 .gitignore）`>*.*<补全-zh-CN>*.*<renderer.js
+`License: ${i.license}`>*.*<`许可证：${i.license}`>*.*<补全-zh-CN>*.*<renderer.js
+`Linked ${t}s`>*.*<`关联的${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Main ${t}`>*.*<`主${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Manage repositories for @${this.props.account.login}`>*.*<`管理 @${this.props.account.login} 的仓库`>*.*<补全-zh-CN>*.*<renderer.js
+`Move ${i} here`>*.*<`将 ${i} 移到此处`>*.*<补全-zh-CN>*.*<renderer.js
+`No matches found for '${n}'`>*.*<`未找到与 '${n}' 匹配的项`>*.*<补全-zh-CN>*.*<renderer.js
+`Open in ${r}`>*.*<`在 ${r} 中打开`>*.*<补全-zh-CN>*.*<renderer.js
+`Open Repository from URL failed, did not find or clone repository: ${e}`>*.*<`从 URL 打开仓库失败，未找到或克隆仓库：${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Open the ${Kf.e.name} website`>*.*<`打开 ${Kf.e.name} 网站`>*.*<补全-zh-CN>*.*<renderer.js
+`Press Enter to insert the selected commit${n} ${s} or Escape to cancel.`>*.*<`按 Enter 插入所选提交${n} ${s}，或按 Escape 取消。`>*.*<补全-zh-CN>*.*<renderer.js
+`Prevented attempt to open path outside of the repository root: ${i}`>*.*<`已阻止打开仓库根目录之外的路径：${i}`>*.*<补全-zh-CN>*.*<renderer.js
+`Preventing direct open of path '${e}' because it was identified as an application bundle`>*.*<`阻止直接打开路径 '${e}'，因为它被识别为应用程序包`>*.*<补全-zh-CN>*.*<renderer.js
+`Pull requests in ${this.getRepositoryName()}`>*.*<`${this.getRepositoryName()} 中的拉取请求`>*.*<补全-zh-CN>*.*<renderer.js
+`Re-run ${e.name}`>*.*<`重新运行 ${e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Reading ${e}`>*.*<`正在读取 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Reasoning: ${(0,sv._c)(e.reasoningEffort)}`>*.*<`推理：${(0,sv._c)(e.reasoningEffort)}`>*.*<补全-zh-CN>*.*<renderer.js
+`Received a non-GitHub repository when opening repository from URL: ${e}`>*.*<`从 URL 打开仓库时收到非 GitHub 仓库：${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Refusing to open absolute path: ${i}`>*.*<`拒绝打开绝对路径：${i}`>*.*<补全-zh-CN>*.*<renderer.js
+`Remove ${e.name}`>*.*<`移除 ${e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Remove ${Ma(e)}`>*.*<`移除 ${Ma(e)}`>*.*<补全-zh-CN>*.*<renderer.js
+`Remove ${t}`>*.*<`移除 ${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Removed ${i.username}`>*.*<`已移除 ${i.username}`>*.*<补全-zh-CN>*.*<renderer.js
+`Rename ${e}`>*.*<`重命名 ${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Rename ${this.props.branch.name}`>*.*<`重命名 ${this.props.branch.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Repositories on ${e.friendlyEndpoint}`>*.*<`${e.friendlyEndpoint} 上的仓库`>*.*<补全-zh-CN>*.*<renderer.js
+`Searching for @${e.username}`>*.*<`正在搜索 @${e.username}`>*.*<补全-zh-CN>*.*<renderer.js
+`Sign out of @${e.login}?`>*.*<`退出登录 @${e.login}？`>*.*<补全-zh-CN>*.*<renderer.js
+`Squash ${r.length} Commits`>*.*<`压缩 ${r.length} 个提交`>*.*<补全-zh-CN>*.*<renderer.js
+`Thank you ${this.props.friendlyName}! 🎉`>*.*<`感谢您，${this.props.friendlyName}！🎉`>*.*<补全-zh-CN>*.*<renderer.js
+`The directory ${t} appears to be a Git repository. Would you like to add this repository instead?`>*.*<`目录 ${t} 看起来是一个 Git 仓库。要改为添加此仓库吗？`>*.*<补全-zh-CN>*.*<renderer.js
+`The directory ${t} appears to be a subfolder Git repository. Did you know about submodules?`>*.*<`目录 ${t} 看起来是一个子文件夹 Git 仓库。您了解子模块吗？`>*.*<补全-zh-CN>*.*<renderer.js
+`There ${t} ${this.state.nonRerunnable.length} ${this.props.failedOnly?"failed ":""}${e} that cannot be re-run`>*.*<`有 ${t} ${this.state.nonRerunnable.length} 个${this.props.failedOnly?"失败的":""}${e}无法重新运行`>*.*<补全-zh-CN>*.*<renderer.js
+`There are no ${this.props.failedOnly?"failed ":""}checks that can be re-run`>*.*<`没有可以重新运行的${this.props.failedOnly?"失败":""}检查`>*.*<补全-zh-CN>*.*<renderer.js
+`This commit has ${t} tag${t>1?"s":""} to push`>*.*<`此提交有 ${t} 个待推送标签`>*.*<补全-zh-CN>*.*<renderer.js
+`Trying to get the folder contents of a non-folder at '${e}'`>*.*<`尝试读取非文件夹 '${e}' 的内容`>*.*<补全-zh-CN>*.*<renderer.js
+`Unable to confirm revealing folder '${e}'`>*.*<`无法确认显示文件夹 '${e}'`>*.*<补全-zh-CN>*.*<renderer.js
+`Unable to open file ${e} in an external program. Please check you have a program associated with this file extension`>*.*<`无法在外部程序中打开文件 ${e}。请确认已有程序关联此文件扩展名`>*.*<补全-zh-CN>*.*<renderer.js
+`Unable to retrieve file information for ${e}`>*.*<`无法获取 ${e} 的文件信息`>*.*<补全-zh-CN>*.*<renderer.js
+`Unable to reveal folder '${e}'`>*.*<`无法显示文件夹 '${e}'`>*.*<补全-zh-CN>*.*<renderer.js
+`Unsupported diff type: ${e}`>*.*<`不支持的差异类型：${e}`>*.*<补全-zh-CN>*.*<renderer.js
+`Unsupported multi operation kind ${r}`>*.*<`不支持的多提交操作类型 ${r}`>*.*<补全-zh-CN>*.*<renderer.js
+`URL action ${t.name} failed`>*.*<`URL 操作 ${t.name} 失败`>*.*<补全-zh-CN>*.*<renderer.js
+`Use current file from ${t}`>*.*<`使用来自 ${t} 的当前文件`>*.*<补全-zh-CN>*.*<renderer.js
+`Use incoming file from ${n}`>*.*<`使用来自 ${n} 的传入文件`>*.*<补全-zh-CN>*.*<renderer.js
+`Use my GitHub${t} account name and email address`>*.*<`使用我的 GitHub${t} 账户名和邮箱`>*.*<补全-zh-CN>*.*<renderer.js
+`Use of credits: ${ov(r)}`>*.*<`额度使用：${ov(r)}`>*.*<补全-zh-CN>*.*<renderer.js
+`Use of credits: ${t}`>*.*<`额度使用：${t}`>*.*<补全-zh-CN>*.*<renderer.js
+`Use the Up and Down arrow keys to choose a new location for the selected commit${n}, then press Enter to confirm or Escape to cancel.`>*.*<`使用上、下方向键为所选提交${n}选择新位置，然后按 Enter 确认或按 Escape 取消。`>*.*<补全-zh-CN>*.*<renderer.js
+`Using changes from ${this.props.conflictState.ourBranch??"current branch"}`>*.*<`使用来自 ${this.props.conflictState.ourBranch??"当前分支"} 的更改`>*.*<补全-zh-CN>*.*<renderer.js
+`Using changes from ${this.props.conflictState.theirBranch??"incoming branch"}`>*.*<`使用来自 ${this.props.conflictState.theirBranch??"传入分支"} 的更改`>*.*<补全-zh-CN>*.*<renderer.js
+`View ${e.name} on GitHub`>*.*<`在 GitHub 上查看 ${e.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`View ${t.name} on GitHub`>*.*<`在 GitHub 上查看 ${t.name}`>*.*<补全-zh-CN>*.*<renderer.js
+`Why are you bypassing this ${this.props.secret.description}?`>*.*<`您为何要绕过此${this.props.secret.description}？`>*.*<补全-zh-CN>*.*<renderer.js
+`Will be created as ${e}. Invalid characters have been replaced by hyphens.`>*.*<`将创建为 ${e}。无效字符已被替换为连字符。`>*.*<补全-zh-CN>*.*<renderer.js
+"Some files were skipped by Copilot. Those need to be resolved manually.">*.*<"有些文件被 Copilot 跳过了。这些文件需要手动解决。">*.*<补全-zh-CN>*.*<renderer.js
+"Configure Copilot in app settings">*.*<"在应用设置中配置 Copilot">*.*<补全-zh-CN>*.*<renderer.js
